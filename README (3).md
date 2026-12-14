@@ -1,238 +1,96 @@
-# 🚀 Hey there, I'm Shidesh Patil!
-
-```{=html}
 <p align="center">
-```
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=230&section=header&text=SHIDESH%20PATIL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Project%20Management&descAlignY=58&descSize=18" width="100%"/>`{=html}
-```{=html}
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:3B0764,100:9333EA&height=220&section=header&text=SHIDESH%20PATIL%20%7C%20DevOps%20Engineer&fontSize=43&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </p>
-```
-```{=html}
 <p align="center">
-```
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&height=55&lines=Aspiring+DevOps+Engineer;Cloud+%26+Automation+Enthusiast;Exploring+Linux+%7C+Docker+%7C+Kubernetes;Learning+CI%2FCD+%26+Infrastructure+as+Code;Agile+%26+Scrum+Project+Coordination;Building+Today%2C+Automating+Tomorrow!" />`{=html}
-```{=html}
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=700&color=C084FC&center=true&vCenter=true&width=750&height=70&lines=Aspiring+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+Terraform+%7C+Ansible;Always+Learning+%26+Building"/>
 </p>
-```
-```{=html}
+
+# 👋 Hello, I'm **Shidesh Patil**  
+
+🎯 **DevOps & Cloud Engineer | Continuous Learner | Automation Enthusiast**
+
+I’m passionate about building efficient, automated infrastructure and learning how modern DevOps tools streamline software delivery. Currently exploring real-world projects to strengthen my hands-on experience in Cloud, CI/CD, and Infrastructure as Code.
+
+---
+
+# 🚀 Skills & Expertise  
+
+### ☁️ **Cloud**
+- AWS  
+
+### 🛠️ **DevOps Tools**
+- Jenkins • Maven  
+
+### 🐳 **Containers**
+- Docker • Kubernetes  
+
+### ⚙️ **Infrastructure as Code**
+- Terraform  
+
+### 🖥️ **Web Servers**
+- Nginx  
+
+### 🐧 **OS & Scripting**
+- Linux • Shell Scripting  
+
+### 🔁 **Other Areas**
+- CI/CD Pipelines • Git • GitHub • Monitoring
+
+---
+
+# 🧰 Tech Stack Icons 
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/DevOps-Aspiring%20Engineer-informational?style=for-the-badge&logo=devops&logoColor=white&color=0078D7"/>`{=html}
-`<img src="https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws"/>`{=html}
-`<img src="https://img.shields.io/badge/Project-Management-purple?style=for-the-badge&logo=target"/>`{=html}
-```{=html}
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,jenkins,git,github,linux,nginx,maven,java,html,css,javascript&theme=light&perline=10">
 </p>
-```
 
-------------------------------------------------------------------------
+---
 
-## 👨‍💻 About Me
+# 🔭 Current Focus
+- Building & deploying CI/CD pipelines  
+- Automating cloud infra using Terraform  
+- Learning advanced Kubernetes and AWS services  
 
-Hey! I'm **Shidesh Patil**, an engineering graduate and aspiring DevOps
-professional passionate about cloud technologies, automation, and
-efficient project delivery.
+---
 
--   ☁️ Exploring Cloud Computing and AWS.
--   🐧 Practicing Linux administration and Shell Scripting.
--   🐳 Learning containerization with Docker and orchestration with
-    Kubernetes.
--   ⚙️ Exploring CI/CD pipelines, Jenkins, Git, and Terraform.
--   📋 Developing Project Management skills through Agile, Scrum, sprint
-    planning, task allocation, and project coordination.
--   🤝 Interested in teamwork, problem-solving, collaboration, and
-    continuous improvement.
+## 📊 GitHub Statistics
 
-**My goal:** Combine DevOps engineering with effective project
-management to build reliable systems and deliver projects efficiently.
+<div align="center">
 
-------------------------------------------------------------------------
+<img src="https://github-readme-stats.vercel.app/api?username=shidesh27&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true" width="48%"/>
 
-## 🛠️ Technical Skills & Toolkit
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shidesh27&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="48%"/>
 
-### ☁️ Cloud & Infrastructure
+</div>
+---
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=aws,terraform"/>`{=html}
-```{=html}
-</p>
-```
-### 🐳 DevOps & Containerization
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,ansible"/>`{=html}
-```{=html}
-</p>
-```
-### 🐧 Operating Systems & Scripting
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=linux,bash,python"/>`{=html}
-```{=html}
-</p>
-```
-### 🔧 Development & Version Control
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=git,github,html,css"/>`{=html}
-```{=html}
-</p>
-```
-### 📋 Project Management & Collaboration
-
--   Agile Methodology
--   Scrum Framework
--   Sprint Planning
--   Daily Stand-up Meetings
--   Task Allocation & Tracking
--   Project Coordination
--   Stakeholder Communication
--   Risk Identification & Issue Tracking
--   Progress Reporting
-
-------------------------------------------------------------------------
-
-## ⚡ My DevOps Journey
-
-``` text
-Developer
-    |
-    v
-Source Code Management
-    |  Git & GitHub
-    v
-Build & Integration
-    |  Maven & Jenkins
-    v
-Containerization
-    |  Docker
-    v
-Orchestration
-    |  Kubernetes
-    v
-Infrastructure Automation
-    |  Terraform & Ansible
-    v
-Cloud Deployment
-    |  AWS
-    v
-Monitoring & Maintenance
-```
-
-------------------------------------------------------------------------
-
-## 🎯 What I'm Currently Working On
-
--   🔹 Practicing AWS services such as EC2, S3, IAM, VPC, and Load
-    Balancing.
--   🔹 Building containerized applications using Docker.
--   🔹 Exploring Kubernetes deployments and services.
--   🔹 Understanding CI/CD automation using Jenkins.
--   🔹 Learning Infrastructure as Code with Terraform.
--   🔹 Improving Linux commands and Shell Scripting.
--   🔹 Practicing Agile project coordination and Scrum activities.
-
-------------------------------------------------------------------------
-
-## 📂 Projects & Hands-on Learning
-
-  -----------------------------------------------------------------------
-  Project                             Technologies
-  ----------------------------------- -----------------------------------
-  AWS Highly Available Application    AWS, EC2, VPC, Load Balancer
-  Deployment                          
-
-  Containerized Web Application       Docker, Docker Compose, Nginx
-
-  NGINX Deployment Using Helm         Kubernetes, Helm, Linux
-
-  Kubernetes Application Deployment   Kubernetes, YAML, Docker
-
-  Infrastructure Provisioning         Terraform, AWS
-  -----------------------------------------------------------------------
-
-*Explore my repositories for implementation details, configurations, and
-project documentation.*
-
-------------------------------------------------------------------------
-
-## 📊 GitHub Analytics
-
-```{=html}
+# 🔗 Social Links 
 <p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=shidesh27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>`{=html}
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shidesh27&layout=compact&theme=tokyonight&hide_border=true" height="170"/>`{=html}
-```{=html}
+  <a href="mailto:omkarnerale2003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/omkar-nerale-85730b317/">  
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/omkarnerale18">  
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/omkar_nerale18/">  
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://hub.docker.com/u/omkarnerale18">  
+    <img src="https://img.shields.io/badge/DockerHub-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  </a>
 </p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://github-readme-streak-stats.herokuapp.com/?user=shidesh27&theme=tokyonight&hide_border=true" width="70%"/>`{=html}
-```{=html}
-</p>
-```
 
-------------------------------------------------------------------------
 
-## 🌐 Let's Connect & Collaborate!
 
-```{=html}
 <p align="center">
-```
-`<a href="https://github.com/shidesh27">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>`{=html}
-`</a>`{=html} `<a href="ADD_YOUR_LINKEDIN_URL_HERE">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>`{=html}
-`</a>`{=html}
-```{=html}
+  <img src="https://komarev.com/ghpvc/?username=omkarnerale18&label=Profile%20Views&color=0e75b6&style=flat" alt="omkarnerale18" />
 </p>
-```
 
-------------------------------------------------------------------------
+---
 
-```{=html}
 <p align="center">
-```
-`<img src="https://komarev.com/ghpvc/?username=shidesh27&label=PROFILE+VISITORS&color=00C9FF&style=for-the-badge"/>`{=html}
-```{=html}
+  ⭐ <i>“Automate everything that can be automated — efficiency is the soul of DevOps.”</i> ⭐
 </p>
-```
-```{=html}
-<h3 align="center">
-```
-💡 "Code. Automate. Collaborate. Deliver. Repeat."
-```{=html}
-</h3>
-```
-```{=html}
-<p align="center">
-```
-🚀 Learning continuously \| Building practically \| Growing
-professionally
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-⭐ Thanks for visiting my profile! Let's build something amazing
-together.
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:243B55,100:141E30&height=110&section=footer"/>`{=html}
-```{=html}
-</p>
-```
