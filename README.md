@@ -1,1 +1,0 @@
-# shidesh_portfolio
